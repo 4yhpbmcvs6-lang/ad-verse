@@ -1,0 +1,15 @@
+{
+  "name": "ad-verse",
+  "version": "1.0.0",
+  "description": "AD-VERSE: el UNO de la publicidad digital. Juego multijugador en tiempo real para 4 equipos.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/run-tests.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}
